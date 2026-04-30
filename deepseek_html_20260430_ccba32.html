@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Riza Nul Siddik | Portofolio & Karya Pendidikan</title>
+    <!-- Google Fonts & Simple CSS Reset -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f9ff;
+            color: #1e2a3e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header / navbar */
+        .navbar {
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e2edf7;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.6rem;
+            background: linear-gradient(135deg, #0b3b5f, #1e6f5c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #2c3e50;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #1e6f5c;
+        }
+
+        .btn-outline-light {
+            background: white;
+            border: 1.5px solid #1e6f5c;
+            padding: 6px 18px;
+            border-radius: 40px;
+            color: #1e6f5c;
+            font-weight: 600;
+        }
+
+        /* hero section */
+        .hero {
+            padding: 4rem 0 3rem 0;
+            background: linear-gradient(135deg, #eef5fc 0%, #ffffff 100%);
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 3rem;
+            justify-content: space-between;
+        }
+
+        .hero-info {
+            flex: 1.2;
+        }
+
+        .hero-badge {
+            background: #d9f0ec;
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #0f5c4e;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-info h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #0a2f44;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            color: #1e6f5c;
+            border-bottom: 3px solid #90e0d0;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: #2c4b66;
+            margin: 1.5rem 0;
+            max-width: 550px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 28px;
+        }
+
+        .btn-primary {
+            background: #1e6f5c;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: #0f5344;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: white;
+            border: 1.5px solid #bdd3e8;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            color: #1e2a3e;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-avatar {
+            flex: 0.8;
+            background: #ffffffcc;
+            border-radius: 48px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            backdrop-filter: blur(2px);
+        }
+
+        .avatar-icon {
+            font-size: 6rem;
+            color: #1e6f5c;
+            background: #e2f0ed;
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            border-radius: 50%;
+        }
+
+        /* section umum */
+        .section {
+            padding: 5rem 0;
+            border-bottom: 1px solid #e2edf7;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #1e6f5c;
+            border-radius: 4px;
+        }
+
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.03);
+            transition: all 0.2s;
+            border: 1px solid #eef3fa;
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .card i {
+            font-size: 2.2rem;
+            color: #1e6f5c;
+            margin-bottom: 1rem;
+        }
+
+        .skill-tag {
+            background: #eef2f7;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: inline-block;
+            margin: 4px 4px 0 0;
+        }
+
+        /* project showcase (materi tugas) */
+        .project-showcase {
+            background: #ffffff;
+            border-radius: 36px;
+            padding: 2rem;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+            border: 1px solid #e2edf7;
+            margin-top: 1rem;
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .badge-project {
+            background: #2c6e5b20;
+            color: #1e6f5c;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+        }
+
+        .handball-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .handball-col {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .handball-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .handball-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .handball-list i {
+            color: #1e6f5c;
+            font-size: 0.9rem;
+            width: 22px;
+        }
+
+        .btn-download {
+            background: #f0f6fe;
+            padding: 12px 24px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            color: #1e6f5c;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 20px;
+            transition: 0.2s;
+            border: 1px solid #cde1f0;
+        }
+
+        footer {
+            background: #0f2c3b;
+            color: #cddfe7;
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+
+        @media (max-width: 780px) {
+            .hero-grid {
+                flex-direction: column;
+            }
+            .nav-flex {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .hero-info h1 {
+                font-size: 2.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-flex">
+        <div class="logo">Riza Nul Siddik</div>
+        <div class="nav-links">
+            <a href="#home">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#portofolio">Portofolio</a>
+            <a href="#kontak" class="btn-outline-light">Hubungi</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-info">
+                <div class="hero-badge">
+                    <i class="fas fa-laptop-code"></i> Web Learner & Calon Pendidik
+                </div>
+                <h1>Riza Nul Siddik <br><span class="highlight">26 tahun • PGSD • Teknologi</span></h1>
+                <p class="hero-desc">
+                    Saya adalah mahasiswa aktif PGSD di Universitas Terbuka, lulusan SMK Mekatronika, dan sedang mendalami dunia web development. 
+                    Percaya bahwa teknologi dan pendidikan bisa berpadu menjadi pengalaman belajar yang kreatif.
+                </p>
+                <div class="contact-buttons">
+                    <a href="mailto:rizanulis@gmail.com" class="btn-primary"><i class="fas fa-envelope"></i> rizanulis@gmail.com</a>
+                    <a href="https://t.me/rizanulis" target="_blank" class="btn-secondary"><i class="fab fa-telegram"></i> Telegram: rizanulis</a>
+                </div>
+                <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                    <span><i class="fas fa-map-marker-alt"></i> Singkawang, Kalbar</span>
+                    <span><i class="fas fa-graduation-cap"></i> Mahasiswa UT – PGSD</span>
+                </div>
+            </div>
+            <div class="hero-avatar">
+                <div class="avatar-icon">
+                    <i class="fas fa-chalkboard-user"></i>
+                </div>
+                <h3 style="margin-top: 16px;">Riza Nul Siddik</h3>
+                <p style="font-size: 0.85rem;">Entry-level Web Dev • Calon Guru Kreatif</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang & Keahlian -->
+    <section id="tentang" class="section">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Latar Teknis</h3>
+                    <p>Lulusan SMK Mekatronika membuat saya familiar dengan logika sistem, otomasi, dan ketelitian. Kini merambah ke dunia web secara otodidak & kursus.</p>
+                    <div style="margin-top: 12px;">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript (dasar)</span>
+                        <span class="skill-tag">Desain slide</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chalkboard"></i>
+                    <h3>Pendidikan & Mengajar</h3>
+                    <p>Mahasiswa aktif PGSD Universitas Terbuka. Passion di bidang pendidikan dan pengembangan bahan ajar yang menarik, interaktif, dan menyenangkan.</p>
+                    <span class="skill-tag">Bahan Presentasi</span>
+                    <span class="skill-tag">Mind Mapping</span>
+                    <span class="skill-tag">Media Visual</span>
+                </div>
+                <div class="card">
+                    <i class="fas fa-hand-peace"></i>
+                    <h3>Karakter & Lokasi</h3>
+                    <p>Berasal dari Singkawang, siap berkolaborasi, gigih belajar, serta menggabungkan teknologi dengan metode pembelajaran yang inovatif.</p>
+                    <span class="skill-tag">Komunikatif</span>
+                    <span class="skill-tag">Adaptif</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTOFOLIO TUGAS KULIAH : MODUL PRESENTASI + MATERI BOLA TANGAN -->
+    <section id="portofolio" class="section">
+        <div class="container">
+            <h2 class="section-title">🎓 Karya & Tugas Kuliah</h2>
+            <p style="margin-bottom: 24px; color: #325b74;">Berikut adalah unggahan tugas kuliah saya: pengembangan bahan presentasi (Modul 3) dan materi ajar “Gerak Dasar Bola Tangan” untuk SD. Menunjukkan pemahaman saya tentang desain pembelajaran yang efektif.</p>
+
+            <!-- TUGAS 1: MODUL PENGEMBANGAN BAHAN PRESENTASI -->
+            <div class="project-showcase" style="margin-bottom: 3rem;">
+                <div class="project-header">
+                    <i class="fas fa-file-powerpoint" style="font-size: 2rem; color:#1e6f5c;"></i>
+                    <h3 style="margin:0;">📘 Modul 3: Pengembangan Bahan Presentasi</h3>
+                    <span class="badge-project">Tugas PGSD – UT</span>
+                </div>
+                <p><strong>Ringkasan:</strong> Modul ini merangkum prinsip pengembangan slide presentasi yang efektif: relevan, sistematis, variatif, interaktif, estetis. Termasuk langkah merancang bahan ajar visual, struktur slide, dan tips praktis desain (font, kontras, aktivitas).</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0 8px;">
+                    <div><i class="fas fa-check-circle" style="color:#1e6f5c;"></i> Prinsip 5S: Relevan, Sistematis, Variatif, Interaktif, Estetis</div>
+                    <div><i class="fas fa-check-circle" style="color:#1e6f5c;"></i> Struktur slide pembuka-isi-aktivitas-penutup</div>
+                    <div><i class="fas fa-check-circle" style="color:#1e6f5c;"></i> Maksimal 6 baris × 6 kata, font ≥24pt</div>
+                </div>
+                <a href="#" class="btn-download" onclick="alert('Modul presentasi telah diunggah sebagai bagian portofolio daring. Terima kasih!')"><i class="fas fa-download"></i> Lihat preview modul (konsep)</a>
+                <p style="font-size: 0.8rem; margin-top: 10px; color:#4d6a7e;">*Disusun berdasarkan prinsip visual learning & desain komunikasi pembelajaran.</p>
+            </div>
+
+            <!-- TUGAS 2: MATERI BOLA TANGAN (SD) yang dilampirkan -->
+            <div class="project-showcase">
+                <div class="project-header">
+                    <i class="fas fa-futbol" style="font-size: 2rem; color:#1e6f5c;"></i>
+                    <h3 style="margin:0;">🤾 Yuk, Kuasai Gerak Dasar Bola Tangan!</h3>
+                    <span class="badge-project">Media Ajar SD Kelas 5</span>
+                </div>
+                <p><strong>Mata Pelajaran:</strong> PJOK | Fase C Kelas 5 | 4 JP (140 menit). Materi ini dirancang untuk membantu siswa memahami, mempraktikkan, dan membuat peta pikiran tentang melempar, menangkap, dan menggiring bola.</p>
+                
+                <div class="handball-content">
+                    <div class="handball-col">
+                        <h4><i class="fas fa-bullseye"></i> Tujuan Pembelajaran</h4>
+                        <ul class="handball-list">
+                            <li><i class="fas fa-check"></i> Mengidentifikasi & menjelaskan gerak melempar, menangkap, menggiring bola.</li>
+                            <li><i class="fas fa-check"></i> Membuat mind map kelompok tentang gerak dasar bola tangan.</li>
+                            <li><i class="fas fa-check"></i> Menyusun rencana proyek produk (pertemuan berikutnya).</li>
+                        </ul>
+                        <h4 style="margin-top: 1rem;">🏅 3 Gerak Dasar</h4>
+                        <ul class="handball-list">
+                            <li><i class="fas fa-hand-peace"></i> <strong>Melempar (Throwing)</strong> – atas, samping, bawah. Pegang bola, ayun, lemparkan.</li>
+                            <li><i class="fas fa-hand-paper"></i> <strong>Menangkap (Catching)</strong> – fokus, tangan seperti mangkuk, tarik ke belakang.</li>
+                            <li><i class="fas fa-shoe-prints"></i> <strong>Menggiring (Dribbling)</strong> – pantulkan dengan satu tangan sambil bergerak.</li>
+                        </ul>
+                    </div>
+                    <div class="handball-col">
+                        <h4><i class="fas fa-users"></i> Aktivitas Kelompok</h4>
+                        <p>Durasi 25 menit: membuat <strong>Mind Map kolaboratif</strong> dengan kertas karton. Setiap kelompok (4-5 siswa) mencantumkan 3 gerak dasar + gambar sederhana + contoh sehari-hari. Presentasi 2 menit.</p>
+                        <h4>📝 Refleksi & Penguatan</h4>
+                        <ul class="handball-list">
+                            <li><i class="fas fa-ticket-alt"></i> Exit ticket: satu hal yang dipahami & ingin dipelajari lebih lanjut.</li>
+                            <li><i class="fas fa-question-circle"></i> Soal singkat: 3 gerak dasar? Maksimal langkah? (3 langkah!) </li>
+                        </ul>
+                        <a href="#" class="btn-download" onclick="alert('Materi ajar Bola Tangan siap digunakan untuk praktik mengajar. Terinspirasi dari pengembangan bahan presentasi modul 3.')"><i class="fas fa-chalkboard"></i> Lihat detail materi ajar</a>
+                    </div>
+                </div>
+                <hr style="margin: 24px 0 8px; border-color: #e0edf5;">
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; margin-top: 16px;">
+                    <div><i class="fas fa-graduation-cap"></i> <strong>Kompetensi Inti (KI)</strong> : Agama, Sosial, Pengetahuan<br> <strong>KD</strong> : 3.1 / 4.1 Gerak manipulatif bola kecil</div>
+                    <div><i class="fas fa-clock"></i> Alokasi: 4 JP | Semester Genap | SDN 24 Singkawang</div>
+                </div>
+            </div>
+
+            <!-- BONUS: PRINSIP PRESENTASI dari tugas riza -->
+            <div style="background: #eef3fa; border-radius: 28px; padding: 1.8rem; margin-top: 2rem;">
+                <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+                    <i class="fas fa-lightbulb" style="font-size: 2rem; color:#1e6f5c;"></i>
+                    <h3 style="margin:0;">🔍 Penerapan Prinsip Presentasi dalam Materi Bola Tangan</h3>
+                </div>
+                <p style="margin-top: 12px;">Berdasarkan modul yang saya kembangkan, materi Bola Tangan ini menerapkan prinsip <strong>relevan</strong> (tujuan & kompetensi), <strong>sistematis</strong> (dari pengertian → gerak dasar → aktivitas), <strong>interaktif</strong> (mind map & refleksi), <strong>estetis sederhana</strong> (visualisasi ikon, bullet jelas). Saya juga merancang struktur slide pembuka-isi-aktivitas-penutup yang sesuai untuk presentasi di kelas.</p>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#kontak" class="btn-primary" style="background: #0f5344;"><i class="fas fa-paper-plane"></i> Tertarik kolaborasi pendidikan? Hubungi saya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & MEDSOS -->
+    <section id="kontak" class="section" style="background: linear-gradient(to right, #f8fafd, #ffffff);">
+        <div class="container">
+            <h2 class="section-title">📬 Hubungi & Terhubung</h2>
+            <div class="card-grid">
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-envelope fa-2x"></i>
+                    <h3>Email</h3>
+                    <p>rizanulis@gmail.com</p>
+                    <a href="mailto:rizanulis@gmail.com" class="btn-secondary" style="padding: 6px 20px;">Kirim Email</a>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fab fa-telegram fa-2x"></i>
+                    <h3>Telegram</h3>
+                    <p>@rizanulis</p>
+                    <a href="https://t.me/rizanulis" target="_blank" class="btn-secondary" style="padding: 6px 20px;">Chat Now</a>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-map-pin fa-2x"></i>
+                    <h3>Lokasi</h3>
+                    <p>Kota Singkawang, Kalimantan Barat</p>
+                    <span class="skill-tag">Siap kerja sama & magang</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p><i class="far fa-copyright"></i> 2026 Riza Nul Siddik — Portofolio Pengembangan Bahan Presentasi & Media Pembelajaran.</p>
+        <p style="margin-top: 12px; font-size: 0.85rem;">Mahasiswa PGSD Universitas Terbuka | Entry-level Web Enthusiast | Berbasis di Singkawang</p>
+        <div style="margin-top: 18px;">
+            <span style="margin: 0 8px;"><i class="fas fa-chalkboard-user"></i> Modul 3 Presentasi</span>
+            <span style="margin: 0 8px;"><i class="fas fa-futbol"></i> Inovasi Gerak Dasar</span>
+            <span style="margin: 0 8px;"><i class="fas fa-brain"></i> Desain Instruksional</span>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
